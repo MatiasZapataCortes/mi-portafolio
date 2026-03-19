@@ -1,44 +1,22 @@
-alert("Hola, este es mi primer JS")
+// Año actual en el footer
+document.getElementById("year").textContent = new Date().getFullYear();
 
-function saludar() {
-    alert("Hola, este es mi camino a ser FullStack");
-}
+// Scroll suave para los enlaces del navbar
+document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+  anchor.addEventListener("click", function (e) {
+    const targetId = this.getAttribute("href");
+    if (!targetId || targetId === "#") return;
 
-// getElement --> busca elemento con la id -- innerText --> cambia el texto
-function cambiarTexto() {
-    document.getElementById("mensaje").innerText = "Ahora soy programador";
+    const target = document.querySelector(targetId);
+    if (!target) return;
 
-}
+    e.preventDefault();
+    const y =
+      target.getBoundingClientRect().top + window.scrollY - 72; // compensa el header
 
-let numero = 0;
-
-function sumar() {
-    numero++;
-    actualizarContador();
-}
-
-function restar() {
-    numero--;
-    actualizarContador();
-}
-
-function actualizarContador() {
-    if (numero == 5) {
-        document.getElementById("contador").innerText = numero + " Llegaste al 5!!";
-    } else {
-        document.getElementById("contador").innerText = numero;
-
-    }
-}
-
-function cambiarColor(color) {
-    document.body.style.backgroundColor = color;
-}
-
-function cambiarColorboton(color) {
-    let botones = document.querySelectorAll(".boton");
-
-    botones.forEach(function (boton) {
-        boton.style.backgroundColor = color;
+    window.scrollTo({
+      top: y,
+      behavior: "smooth",
     });
-}
+  });
+});

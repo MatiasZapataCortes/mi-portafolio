@@ -1,79 +1,160 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Primera pagina</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio | Matías Zapata</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
-
 <body>
-    <header>
-        <h1>Mi pagina web</h1>
-    </header>
-    <main>
+  <header class="header">
+    <div class="container header__content">
+      <div class="logo">MZ<span>.</span></div>
+      <nav class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
 
-        <div class="contenedor">
-            <section class="card">
-                <h2>Sobre mi</h2>
-                <p>Me gusta programar y quiero ser fullstack</p>
-                <button class="boton" onclick="window.location.href='https://google.com'">Ir a Google</button>
-                <p>Primera imagen en mi html</p>
-                <img src="https://via.placeholder.com/300" alt="Imagen">
-
-                <ul title="Lista con puntos">
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                </ul>
-
-                <ol title="Lista enumerada">
-                    <li>Aprender HTML</li>
-                    <li>Aprender CSS</li>
-                    <li>Aprender JavaScript</li>
-                </ol>
-            </section>
-
-            <section>
-                <h2>Tecnologías que quiero aprender</h2>
-                <ul>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                    <li>React</li>
-                </ul>
-            </section>
-
-            <section>
-                <button class="boton" onclick="saludar()">Saludar</button>
-                <p id="mensaje">Me gusta programar y quiero ser fullstack</p>
-                <button class="boton" onclick="cambiarTexto()">Cambiar texto</button>
-            </section>
-
-            <section>
-                <h2 id="contador">0</h2>
-                <button class="boton" onclick="sumar()">Suma +1</button>
-                <button class="boton" onclick="restar()">Restar -1</button>
-            </section>
-
-            <section>
-                <button class="boton" onclick="cambiarColor('lightblue')">Azul</button>
-                <button class="boton" onclick="cambiarColor('lightgreen')">Verde</button>
-                <button class="boton" onclick="cambiarColor('lightcoral')">Rojo</button>
-                <button class="boton" onclick="cambiarColor('white')">Blanco</button>
-                <button class="boton" onclick="cambiarColorboton('green')"">Cambia color del boton</button>
-                <button class=" boton" onclick="cambiarColorboton('blue')"">Cambia color del boton</button>
-
-
-            </section>
-
+  <main>
+    <!-- INICIO -->
+    <section id="inicio" class="section mia">
+      <div class="container hero__content">
+        <div>
+          <p class="tag_title">Frontend Developer</p>
+          <h1 class="mi_nombre">Hola, soy <span>Matías</span>.</h1>
+          <p class="mi_descripcion">
+            Desarrollador frontend enfocado en crear interfaces limpias, modernas y funcionales.
+          </p>
+          <div class="botones">
+            <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+            <a href="#contacto" class="btn btn--ghost">Contactarme</a>
+          </div>
         </div>
-    </main>
-    <script src=" script.js"></script>
-</body>
-<footer>
-    <p>© 2026 Mi página web</p>
-</footer>
+        <div class="mi_card">
+          <div class="logo_disponible">Disponible para colaborar</div>
+          <p class="mi_card-title">Stack actual</p>
+          <ul class="mi_list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="section">
+      <div class="container section__content">
+        <div class="section__header">
+          <h2>Sobre mí</h2>
+          <p>Conoceme un poco más</p>
+        </div>
+        <div class="about">
+          <p>
+            Soy un desarrollador frontend en crecimiento, apasionado por aprender y construir
+            proyectos que mezclen buen diseño con código limpio. Me gusta trabajar con
+            tecnologías web modernas y mejorar constantemente mis habilidades.
+          </p>
+          <div class="about__grid">
+            <div class="about__card">
+              <h3>Habilidades</h3>
+              <ul>
+                <li>Maquetado responsive con HTML y CSS</li>
+                <li>JavaScript básico/intermedio</li>
+                <li>Dark mode & diseño minimalista</li>
+              </ul>
+            </div>
+            <div class="about__card">
+              <h3>Lo que busco</h3>
+              <ul>
+                <li>Seguir practicando frontend</li>
+                <li>Participar en proyectos reales</li>
+                <li>Colaborar con otros desarrolladores</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section section--alt">
+      <div class="container section__content">
+        <div class="section__header">
+          <h2>Proyectos</h2>
+          <p>Algunos trabajos en los que he estado</p>
+        </div>
+        <div class="projects">
+          <article class="project-card">
+            <div class="project-card__header">
+              <h3>Primer proyecto IA</h3>
+              <span class="project-card__tag">Python / IA básica</span>
+            </div>
+            <p class="project-card__description">
+              Proyecto inicial donde exploro conceptos básicos de inteligencia artificial y lógica usando Python.
+              Me sirvió para entender mejor cómo pensar algoritmos y manejar archivos.
+            </p>
+            <div class="project-card__footer">
+              <a
+                href="https://github.com/MatiasZapataCortes/primer-proyecto"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="link"
+              >
+                Ver en GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- duplicar este bloque -->
+          <!--
+          <article class="project-card">
+            ...
+          </article>
+          -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section">
+      <div class="container section__content">
+        <div class="section__header">
+          <h2>Contacto</h2>
+          <p>Hablemos de tu próximo proyecto</p>
+        </div>
+        <div class="contact">
+          <p>
+            Si quieres que trabajemos juntos o simplemente quieres saludar, puedes escribirme por correo
+            o a través de mis redes.
+          </p>
+          <div class="contact__links">
+            <a href="mailto:ml.zapatacortes@gmail.com" class="btn btn--primary">Enviar email</a>
+            <a href="https://github.com/MatiasZapataCortes" target="_blank" rel="noopener noreferrer" class="link">
+              GitHub
+            </a>
+            <a href="https://www.instagram.com/matiaas.zapata/?hl=es-la" target="_blank" rel="noopener noreferrer" class="link">
+                Instagram
+              </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__content">
+      <p>© <span id="year"></span> Matías Zapata. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
