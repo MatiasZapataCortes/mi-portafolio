@@ -405,6 +405,21 @@
   .link:hover::after {
     width: 100%;
   }
+
+  .certificados-hint {
+    margin: 1.25rem 0 0;
+    font-size: 0.85rem;
+    color: var(--text-soft);
+    max-width: 40rem;
+  }
+
+  .certificados-hint code {
+    font-size: 0.8em;
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid var(--border);
+  }
   
   /* Contacto */
   
